@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CalculatorApp"
+rootProject.name = "K244111400_Mobile"
 include(":app")
