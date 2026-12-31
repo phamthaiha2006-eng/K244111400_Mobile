@@ -1,0 +1,12 @@
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="calc_surface">#F9F8F5</color>
+    <color name="calc_number">#EAE7E2</color>
+    <color name="calc_function">#D8D1C8</color>
+    <color name="calc_operator">#FF9500</color>
+    <color name="calc_equal">#E65C00</color>
+    <color name="calc_text">#202020</color>
+    <color name="calc_secondary">#858585</color>
+    <color name="calc_ripple">#24202020</color>
+    <color name="calc_light_ripple">#50FFFFFF</color>
+</resources>
