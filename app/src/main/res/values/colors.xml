@@ -9,4 +9,5 @@
     <color name="calc_secondary">#858585</color>
     <color name="calc_ripple">#24202020</color>
     <color name="calc_light_ripple">#50FFFFFF</color>
+    <color name="tax_secondary">#757575</color>
 </resources>

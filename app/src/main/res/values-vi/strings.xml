@@ -1,0 +1,21 @@
+<resources>
+    <string name="str_salary">Lương gộp</string>
+    <string name="invalid_monthly_salary">Nhập số nguyên từ 0 đến 2147483647 đồng</string>
+    <string name="str_tax_simple">Thuế đơn giản</string>
+    <string name="str_tax_full_topping">Thuế đầy đủ</string>
+    <string name="str_net_salary">Lương thực nhận</string>
+    <string name="str_tax_amount">Thuế phải nộp</string>
+    <string name="dependents">Số người phụ thuộc đủ điều kiện </string>
+    <string name="insurance">Bảo hiểm đã trừ: %1$s VNĐ</string>
+    <string name="invalid_number">Nhập số nguyên từ 0 đến 2147483647</string>
+    <string name="pending_tax">Chưa tính</string>
+    <string name="dependents_hint">Số người phụ thuộc</string>
+    <string name="ask_say_yes">Có</string>
+    <string name="ask_say_no">Không</string>
+    <string name="income_tax_title">Thuế thu nhập</string>
+    <string name="salary_caption">Trước thuế và bảo hiểm</string>
+    <string name="salary_unit">VNĐ / tháng</string>
+    <string name="ask_for_close">Đóng màn hình tính thuế?</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="str_close">Đóng</string>
+</resources>

@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/calc_surface"
+    android:focusableInTouchMode="true"
+    android:fillViewport="true"
+    tools:context=".AmountTaxActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnTaxBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="-12dp"
+                android:layout_marginEnd="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/cd_back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/calc_text" />
+
+            <TextView
+                style="@style/TaxText"
+                android:accessibilityHeading="true"
+                android:text="@string/income_tax_title"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtSalary"
+            style="@style/TaxText.Heading"
+            android:layout_marginTop="20dp"
+            android:labelFor="@id/edtSalary"
+            android:text="@string/str_salary" />
+
+        <TextView
+            style="@style/TaxText.Caption"
+            android:text="@string/salary_caption" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/tax_input"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:paddingEnd="16dp">
+
+            <EditText
+                android:id="@+id/edtSalary"
+                style="@style/TaxInput"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:digits="0123456789."
+                android:imeOptions="actionNext"
+                android:nextFocusForward="@id/edtDependents"
+                android:text="80000000" />
+
+            <TextView
+                style="@style/TaxText.Caption"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="0dp"
+                android:text="@string/salary_unit" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/TaxText.Heading"
+            android:layout_marginTop="20dp"
+            android:labelFor="@id/edtDependents"
+            android:text="@string/dependents" />
+
+        <TextView
+            style="@style/TaxText.Caption"
+            android:text="@string/str_tax_full_topping" />
+
+        <EditText
+            android:id="@+id/edtDependents"
+            style="@style/TaxInput"
+            android:layout_marginTop="10dp"
+            android:hint="@string/dependents_hint"
+            android:imeOptions="actionDone"
+            android:textFontWeight="400"
+            android:textSize="18sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:baselineAligned="false">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTaxSimple"
+                style="@style/TaxButton"
+                android:onClick="doTaxSimple"
+                android:text="@string/str_tax_simple"
+                app:backgroundTint="@color/calc_operator" />
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTaxFullTopping"
+                style="@style/TaxButton"
+                android:onClick="doTaxFullTopping"
+                android:text="@string/str_tax_full_topping"
+                app:backgroundTint="@color/calc_function" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/taxResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:layout_weight="1"
+            app:cardBackgroundColor="@color/calc_number"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txtNetSalary"
+                        style="@style/TaxText"
+                        android:text="@string/str_net_salary"
+                        android:textColor="@color/calc_equal"
+                        android:textFontWeight="600" />
+
+                    <TextView
+                        android:id="@+id/edtTextNetSalary"
+                        style="@style/TaxText"
+                        android:layout_marginTop="6dp"
+                        android:accessibilityLiveRegion="polite"
+                        android:autoSizeMaxTextSize="32sp"
+                        android:autoSizeMinTextSize="12sp"
+                        android:autoSizeStepGranularity="1sp"
+                        android:autoSizeTextType="uniform"
+                        android:maxLines="1"
+                        android:minHeight="40dp"
+                        android:text="@string/pending_tax"
+                        android:textSize="32sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="16dp"
+                    android:background="@color/calc_function" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txtTaxAmount"
+                        style="@style/TaxText"
+                        android:text="@string/str_tax_amount"
+                        android:textColor="@color/tax_secondary" />
+
+                    <TextView
+                        android:id="@+id/edtTextTaxAmount"
+                        style="@style/TaxText"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/pending_tax"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        android:id="@+id/txtInsurance"
+                        style="@style/TaxText.Caption"
+                        android:layout_marginTop="8dp"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClose"
+            style="@style/TaxButton"
+            android:layout_width="match_parent"
+            android:layout_weight="0"
+            android:text="@string/str_close"
+            app:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/calc_function"
+            app:strokeWidth="1dp" />
+    </LinearLayout>
+</ScrollView>

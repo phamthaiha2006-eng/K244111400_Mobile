@@ -1,0 +1,21 @@
+<resources>
+    <string name="cd_back">Navigate back</string>
+    <string name="str_salary">Gross salary</string>
+    <string name="invalid_monthly_salary">Enter an integer from 0 to 2147483647 VND</string>
+    <string name="str_tax_simple">Simple tax</string>
+    <string name="str_tax_full_topping">Full tax</string>
+    <string name="str_net_salary">Net salary</string>
+    <string name="str_tax_amount">Tax amount</string>
+    <string name="dependents">Eligible dependents</string>
+    <string name="insurance">Insurance deducted: %1$s VNĐ</string>
+    <string name="invalid_number">Enter a whole number from 0 to 2147483647</string>
+    <string name="pending_tax">Not calculated</string>
+    <string name="dependents_hint">Number of dependents</string>
+    <string name="str_close">Close</string>
+    <string name="ask_for_close">Close income tax?</string>
+    <string name="ask_say_yes">Yes</string>
+    <string name="ask_say_no">No</string>
+    <string name="income_tax_title">Income tax</string>
+    <string name="salary_caption">Before tax and insurance</string>
+    <string name="salary_unit">VND / month</string>
+</resources>

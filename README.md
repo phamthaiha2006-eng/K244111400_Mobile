@@ -7,10 +7,11 @@ Các bài tập Android dùng chung module `app` và cấu hình Gradle. Mỗi b
 | Bài tập | Java | Layout |
 | --- | --- | --- |
 | Máy tính | [CalculatorActivity](app/src/main/java/com/phamthaiha/talent_k24411/CalculatorActivity.java) | [activity_calculator.xml](app/src/main/res/layout/activity_calculator.xml) |
+| Thuế thu nhập | [AmountTaxActivity](app/src/main/java/com/phamthaiha/talent_k24411/AmountTaxActivity.java) | [activity_amount_tax.xml](app/src/main/res/layout/activity_amount_tax.xml) |
 
 ## Chạy dự án
 
-Mở thư mục gốc của repository trong Android Studio, cài Android SDK 37 và đồng bộ Gradle. Chọn **Run** trên thiết bị Android 9 trở lên. Ứng dụng hiện mở màn hình máy tính.
+Mở thư mục gốc của repository trong Android Studio, cài Android SDK 37 và đồng bộ Gradle. Chọn **Run** trên thiết bị Android 9 trở lên. Sau khi cài đặt, mở **Calculator** hoặc **Income tax** (Thuế thu nhập) từ danh sách ứng dụng trên thiết bị.
 
 Trên macOS hoặc Linux, chạy `./gradlew :app:assembleDebug` để build APK debug.
 

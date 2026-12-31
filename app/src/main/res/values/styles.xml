@@ -1,0 +1,49 @@
+<resources>
+    <style name="TaxText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/calc_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TaxText.Heading">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+
+    <style name="TaxText.Caption">
+        <item name="android:textColor">@color/tax_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginTop">3dp</item>
+    </style>
+
+    <dimen name="tax_salary_size">22sp</dimen>
+    <dimen name="tax_salary_min_size">14sp</dimen>
+
+    <style name="TaxInput" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:background">@drawable/tax_input</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:inputType">number</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/calc_text</item>
+        <item name="android:textColorHint">@color/tax_secondary</item>
+        <item name="android:textSize">@dimen/tax_salary_size</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TaxButton" parent="CalcKey">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">0dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+</resources>
